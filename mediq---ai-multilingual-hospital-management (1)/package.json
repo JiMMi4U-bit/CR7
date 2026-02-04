@@ -1,0 +1,16 @@
+{
+  "name": "mediq-hospital-management",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "echo 'Deploying to Netlify...'",
+    "start": "npx serve ."
+  },
+  "dependencies": {
+    "@google/genai": "^1.39.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.1.3"
+  }
+}

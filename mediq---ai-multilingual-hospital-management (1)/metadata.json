@@ -1,0 +1,7 @@
+{
+  "name": "MediQ - AI Multilingual Hospital Management",
+  "description": "A cutting-edge hospital management system featuring AI-driven symptom triage, pharmacy assistance, and a multilingual patient-doctor communication portal with glassmorphism design.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
